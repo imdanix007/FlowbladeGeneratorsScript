@@ -1,0 +1,6 @@
+{
+"plugins":[
+		{ "folder":"Cinematic_Title_Reveal_V1", "scriptfile":"Cinematic_Title_Reveal_V1.py", "name":"Cinematic Title V1", "category":"Animated Texts", "defaultrender":"clip"},
+		{ "folder":"Cinematic_Title_Reveal_V2", "scriptfile":"Cinematic_Title_Reveal_V2.py", "name":"Cinematic Title V2", "category":"Animated Texts", "defaultrender":"clip"}
+	 ]
+}
