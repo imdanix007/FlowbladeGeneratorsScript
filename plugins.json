@@ -1,6 +1,14 @@
 {
 "plugins":[
 		{ "folder":"Cinematic_Title_Reveal_V1", "scriptfile":"Cinematic_Title_Reveal_V1.py", "name":"Cinematic Title V1", "category":"Animated Texts", "defaultrender":"clip"},
-		{ "folder":"Cinematic_Title_Reveal_V2", "scriptfile":"Cinematic_Title_Reveal_V2.py", "name":"Cinematic Title V2", "category":"Animated Texts", "defaultrender":"clip"}
+		{ "folder":"Cinematic_Title_Reveal_V2", "scriptfile":"Cinematic_Title_Reveal_V2.py", "name":"Cinematic Title V2", "category":"Animated Texts", "defaultrender":"clip"},
+		{ "folder":"text_4", "scriptfile":"lower_third_bar.py", "name":"Lower Third Bar", "category":"Animated Texts", "defaultrender":"alphaclip"},
+		{ "folder":"text_5", "scriptfile":"lower_third_split.py", "name":"Lower Third Split Line", "category":"Animated Texts", "defaultrender":"alphaclip"},
+		{ "folder":"text_6", "scriptfile":"pop_title.py", "name":"Pop Title", "category":"Animated Texts", "defaultrender":"alphaclip"},
+		{ "folder":"text_7", "scriptfile":"tracking_title.py", "name":"Cinematic Tracking Title", "category":"Animated Texts", "defaultrender":"alphaclip"},
+		{ "folder":"text_8", "scriptfile":"mask_wipe_title.py", "name":"Mask Wipe Title", "category":"Animated Texts", "defaultrender":"alphaclip"},
+		{ "folder":"text_9", "scriptfile":"word_stagger.py", "name":"Word Stagger Rise", "category":"Animated Texts", "defaultrender":"alphaclip"},
+		{ "folder":"text_10", "scriptfile":"glitch_title.py", "name":"Glitch Title", "category":"Animated Texts", "defaultrender":"alphaclip"},
+		{ "folder":"text_11", "scriptfile":"callout_pill.py", "name":"Callout Pill", "category":"Animated Texts", "defaultrender":"alphaclip"}
 	 ]
 }
