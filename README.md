@@ -20,15 +20,19 @@ The scripts can be integrated into Flowblade to create additional text animation
 
 ## Installation Guide
 
-The following installation method is based on my setup using Linux Mint 27 and Flowblade installed through the Software Manager.
+The following installation method is based on my setup using Linux Mint 27 and Flowblade (2.22) installed through the Software Manager.
 
 ### 1. Install Flowblade
 
-Install Flowblade using the Linux Mint Software Manager.
+Install Flowblade(2.22) using the Linux Mint Software Manager or your distro package manager.
 
 This provides Flowblade along with the required system dependencies.
 
-### 2. Clone the Official Flowblade Repository
+or
+
+You can manually install dependencies
+
+### 2. Get Latest version of Flowblade (2.24)
 
 Open a terminal and clone the official Flowblade source repository:
 
